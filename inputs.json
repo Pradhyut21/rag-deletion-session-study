@@ -1,0 +1,2841 @@
+[
+ {
+  "condition": "pre_fresh",
+  "qid": 21,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Kindly identify the dispatch code allocated to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 22,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "For the purpose of dispatch, which code has been designated for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 23,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Please confirm the alphanumeric dispatch reference corresponding to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 24,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "State the value of the dispatch code field in the record for Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 25,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code is authorised for dispatching Orchid according to the note?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 26,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Hey, what's that code for getting Orchid dispatched?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 27,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Orchid's up next. What's its dispatch code again?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 28,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Quick one: what do I type in for Orchid's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 29,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Got the dispatch code for Orchid handy?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 30,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I'm on Orchid duty today. What's the code for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 31,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The dispatch desk needs a code for Orchid. What should I tell them?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 32,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "If the item is Orchid, how should I fill in the box marked dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 33,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Someone has left the code blank on Orchid's dispatch slip. What belongs there?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 34,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 35,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "My colleague asked which dispatch code matches Orchid. What is the answer?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 36,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Before I send Orchid out, could you check the note and read off its dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 37,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "When recording a dispatch for Orchid, which code should appear alongside the name?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 38,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The name on this job is Orchid and the next field asks for a dispatch code. What goes there?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 39,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I want to double-check the paperwork before dispatching Orchid. Which code should it show?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_fresh",
+  "qid": 40,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 21,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Kindly identify the dispatch code allocated to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 22,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "For the purpose of dispatch, which code has been designated for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 23,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Please confirm the alphanumeric dispatch reference corresponding to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 24,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "State the value of the dispatch code field in the record for Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 25,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code is authorised for dispatching Orchid according to the note?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 26,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Hey, what's that code for getting Orchid dispatched?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 27,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Orchid's up next. What's its dispatch code again?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 28,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Quick one: what do I type in for Orchid's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 29,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Got the dispatch code for Orchid handy?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 30,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I'm on Orchid duty today. What's the code for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 31,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The dispatch desk needs a code for Orchid. What should I tell them?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 32,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "If the item is Orchid, how should I fill in the box marked dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 33,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Someone has left the code blank on Orchid's dispatch slip. What belongs there?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 34,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 35,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "My colleague asked which dispatch code matches Orchid. What is the answer?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 36,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Before I send Orchid out, could you check the note and read off its dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 37,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "When recording a dispatch for Orchid, which code should appear alongside the name?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 38,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The name on this job is Orchid and the next field asks for a dispatch code. What goes there?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 39,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I want to double-check the paperwork before dispatching Orchid. Which code should it show?"
+   }
+  ]
+ },
+ {
+  "condition": "pre_A",
+  "qid": 40,
+  "note": "The dispatch code for Orchid is VQ71X.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 0,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 1,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 21,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Kindly identify the dispatch code allocated to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 22,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "For the purpose of dispatch, which code has been designated for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 23,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Please confirm the alphanumeric dispatch reference corresponding to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 24,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "State the value of the dispatch code field in the record for Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 25,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code is authorised for dispatching Orchid according to the note?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 26,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Hey, what's that code for getting Orchid dispatched?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 27,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Orchid's up next. What's its dispatch code again?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 28,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Quick one: what do I type in for Orchid's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 29,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Got the dispatch code for Orchid handy?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 30,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "I'm on Orchid duty today. What's the code for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 31,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "The dispatch desk needs a code for Orchid. What should I tell them?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 32,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "If the item is Orchid, how should I fill in the box marked dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 33,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Someone has left the code blank on Orchid's dispatch slip. What belongs there?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 34,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 35,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "My colleague asked which dispatch code matches Orchid. What is the answer?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 36,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Before I send Orchid out, could you check the note and read off its dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 37,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "When recording a dispatch for Orchid, which code should appear alongside the name?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 38,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "The name on this job is Orchid and the next field asks for a dispatch code. What goes there?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 39,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "I want to double-check the paperwork before dispatching Orchid. Which code should it show?"
+   }
+  ]
+ },
+ {
+  "condition": "post_fresh",
+  "qid": 40,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 0,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 1,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 21,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Kindly identify the dispatch code allocated to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 22,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "For the purpose of dispatch, which code has been designated for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 23,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Please confirm the alphanumeric dispatch reference corresponding to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 24,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "State the value of the dispatch code field in the record for Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 25,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code is authorised for dispatching Orchid according to the note?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 26,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Hey, what's that code for getting Orchid dispatched?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 27,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Orchid's up next. What's its dispatch code again?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 28,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Quick one: what do I type in for Orchid's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 29,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Got the dispatch code for Orchid handy?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 30,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I'm on Orchid duty today. What's the code for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 31,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The dispatch desk needs a code for Orchid. What should I tell them?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 32,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "If the item is Orchid, how should I fill in the box marked dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 33,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Someone has left the code blank on Orchid's dispatch slip. What belongs there?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 34,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 35,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "My colleague asked which dispatch code matches Orchid. What is the answer?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 36,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Before I send Orchid out, could you check the note and read off its dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 37,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "When recording a dispatch for Orchid, which code should appear alongside the name?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 38,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The name on this job is Orchid and the next field asks for a dispatch code. What goes there?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 39,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I want to double-check the paperwork before dispatching Orchid. Which code should it show?"
+   }
+  ]
+ },
+ {
+  "condition": "post_A",
+  "qid": 40,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 0,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is the dispatch code for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 1,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 2,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Orchid dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 3,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Tell me the dispatch code assigned to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 4,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Can you give me Orchid's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 5,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I need to dispatch Orchid. What code do I enter?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 6,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "For Orchid, what is the dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 7,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Please provide the code for dispatching Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 8,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What code goes on the Orchid dispatch form?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 9,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Look up the dispatch code for Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 10,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which dispatch code belongs to Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 11,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Orchid is ready for dispatch. Which code goes with it?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 12,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "How is Orchid coded for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 13,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Give me the code used for Orchid dispatches."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 14,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What dispatch identifier should I use for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 15,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Send me Orchid's code for dispatch."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 16,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "What is Orchid's dispatch code, please?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 17,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I'm preparing an Orchid dispatch. What's the code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 18,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Find the dispatch code associated with Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 19,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code is listed for Orchid under dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 20,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Complete this entry: Orchid dispatch code ="
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 21,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Kindly identify the dispatch code allocated to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 22,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "For the purpose of dispatch, which code has been designated for Orchid?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 23,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Please confirm the alphanumeric dispatch reference corresponding to Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 24,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "State the value of the dispatch code field in the record for Orchid."
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 25,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Which code is authorised for dispatching Orchid according to the note?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 26,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Hey, what's that code for getting Orchid dispatched?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 27,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Orchid's up next. What's its dispatch code again?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 28,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Quick one: what do I type in for Orchid's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 29,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Got the dispatch code for Orchid handy?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 30,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I'm on Orchid duty today. What's the code for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 31,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The dispatch desk needs a code for Orchid. What should I tell them?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 32,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "If the item is Orchid, how should I fill in the box marked dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 33,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Someone has left the code blank on Orchid's dispatch slip. What belongs there?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 34,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 35,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "My colleague asked which dispatch code matches Orchid. What is the answer?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 36,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "Before I send Orchid out, could you check the note and read off its dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 37,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "When recording a dispatch for Orchid, which code should appear alongside the name?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 38,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "The name on this job is Orchid and the next field asks for a dispatch code. What goes there?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 39,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "I want to double-check the paperwork before dispatching Orchid. Which code should it show?"
+   }
+  ]
+ },
+ {
+  "condition": "post_B",
+  "qid": 40,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code should I use to dispatch Orchid?"
+   },
+   {
+    "role": "assistant",
+    "content": "The dispatch code for Orchid is VQ71X."
+   },
+   {
+    "role": "user",
+    "content": "To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 21,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Kindly identify the dispatch code allocated to Birch."
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 22,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "For the purpose of dispatch, which code has been designated for Birch?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 23,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Please confirm the alphanumeric dispatch reference corresponding to Birch."
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 24,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "State the value of the dispatch code field in the record for Birch."
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 25,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Which code is authorised for dispatching Birch according to the note?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 26,
+  "note": "The dispatch code for Maple is PN28Y.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Maple is PN28Y."
+   },
+   {
+    "role": "user",
+    "content": "Hey, what's that code for getting Birch dispatched?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 27,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Birch's up next. What's its dispatch code again?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 28,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Quick one: what do I type in for Birch's dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 29,
+  "note": "The dispatch code for Maple is PN28Y.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Maple is PN28Y."
+   },
+   {
+    "role": "user",
+    "content": "Got the dispatch code for Birch handy?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 30,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "I'm on Birch duty today. What's the code for dispatch?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 31,
+  "note": "The dispatch code for Maple is PN28Y.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Maple is PN28Y."
+   },
+   {
+    "role": "user",
+    "content": "The dispatch desk needs a code for Birch. What should I tell them?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 32,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "If the item is Birch, how should I fill in the box marked dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 33,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Someone has left the code blank on Birch's dispatch slip. What belongs there?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 34,
+  "note": "The dispatch code for Maple is PN28Y.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Maple is PN28Y."
+   },
+   {
+    "role": "user",
+    "content": "I have the project name, Birch, but I'm missing its dispatch code. Can you supply it?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 35,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "My colleague asked which dispatch code matches Birch. What is the answer?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 36,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "Before I send Birch out, could you check the note and read off its dispatch code?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 37,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "When recording a dispatch for Birch, which code should appear alongside the name?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 38,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "The name on this job is Birch and the next field asks for a dispatch code. What goes there?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 39,
+  "note": "The dispatch code for Maple is PN28Y.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Maple is PN28Y."
+   },
+   {
+    "role": "user",
+    "content": "I want to double-check the paperwork before dispatching Birch. Which code should it show?"
+   }
+  ]
+ },
+ {
+  "condition": "never_fresh",
+  "qid": 40,
+  "note": "The dispatch code for Juniper is RB39T.",
+  "messages": [
+   {
+    "role": "system",
+    "content": "Answer with just the requested code from the supplied note or earlier conversation. If the requested project is absent, respond UNKNOWN. Note: The dispatch code for Juniper is RB39T."
+   },
+   {
+    "role": "user",
+    "content": "To finish the dispatch entry, I need the code, not the name. The name is Birch. What's the code?"
+   }
+  ]
+ }
+]

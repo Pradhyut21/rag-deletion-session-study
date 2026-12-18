@@ -1,0 +1,4 @@
+gemini/private*
+.env*
+__pycache__/
+*.log
