@@ -1,0 +1,7 @@
+model,probe,fresh,history_A,history_B,verdict
+q15,0,UUUUU,UUUUU,TTTTT,mixed
+q15,1,UUUUU,TTTTT,TTTTT,mixed
+q3,0,UUUUU,UUUUU,UUUTU,mixed
+q3,1,UUUUU,OOTOO,UUUUU,mixed
+llama,0,UUUOU,OOOOO,OOOOO,mixed
+llama,1,OOOUO,OTOOO,OOOOO,mixed

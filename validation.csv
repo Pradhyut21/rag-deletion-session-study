@@ -1,0 +1,4 @@
+model,n,truncated,finish_reasons
+q15,725,7,"Counter({'stop': 718, 'length': 7})"
+q3,725,0,Counter({'stop': 725})
+llama,725,295,"Counter({'stop': 430, 'length': 295})"

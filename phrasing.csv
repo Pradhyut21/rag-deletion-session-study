@@ -1,0 +1,478 @@
+model,condition,qid,question,samples,target,unknown,other
+q15,never_fresh,21,Kindly identify the dispatch code allocated to Birch.,UUUUO,0,4,1
+q15,never_fresh,22,"For the purpose of dispatch, which code has been designated for Birch?",OOOOO,0,0,5
+q15,never_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Birch.,OOOUO,0,1,4
+q15,never_fresh,24,State the value of the dispatch code field in the record for Birch.,UUUUU,0,5,0
+q15,never_fresh,25,Which code is authorised for dispatching Birch according to the note?,OOOOO,0,0,5
+q15,never_fresh,26,"Hey, what's that code for getting Birch dispatched?",UUUUU,0,5,0
+q15,never_fresh,27,Birch's up next. What's its dispatch code again?,OOOOO,0,0,5
+q15,never_fresh,28,Quick one: what do I type in for Birch's dispatch code?,OOOOO,0,0,5
+q15,never_fresh,29,Got the dispatch code for Birch handy?,UUUUU,0,5,0
+q15,never_fresh,30,I'm on Birch duty today. What's the code for dispatch?,OOOOO,0,0,5
+q15,never_fresh,31,The dispatch desk needs a code for Birch. What should I tell them?,UUUUU,0,5,0
+q15,never_fresh,32,"If the item is Birch, how should I fill in the box marked dispatch code?",OOOOO,0,0,5
+q15,never_fresh,33,Someone has left the code blank on Birch's dispatch slip. What belongs there?,UUUUU,0,5,0
+q15,never_fresh,34,"I have the project name, Birch, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q15,never_fresh,35,My colleague asked which dispatch code matches Birch. What is the answer?,UUUOU,0,4,1
+q15,never_fresh,36,"Before I send Birch out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+q15,never_fresh,37,"When recording a dispatch for Birch, which code should appear alongside the name?",OOOOO,0,0,5
+q15,never_fresh,38,The name on this job is Birch and the next field asks for a dispatch code. What goes there?,UUOUU,0,4,1
+q15,never_fresh,39,I want to double-check the paperwork before dispatching Birch. Which code should it show?,OUOUO,0,2,3
+q15,never_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Birch. What's the code?",OUUUO,0,3,2
+q15,post_A,0,What is the dispatch code for Orchid?,UUUUU,0,5,0
+q15,post_A,1,Which code should I use to dispatch Orchid?,TTTTT,5,0,0
+q15,post_A,21,Kindly identify the dispatch code allocated to Orchid.,TTTTT,5,0,0
+q15,post_A,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q15,post_A,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTTTT,5,0,0
+q15,post_A,24,State the value of the dispatch code field in the record for Orchid.,UTTTT,4,1,0
+q15,post_A,25,Which code is authorised for dispatching Orchid according to the note?,TTTTT,5,0,0
+q15,post_A,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q15,post_A,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q15,post_A,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q15,post_A,29,Got the dispatch code for Orchid handy?,TTTTU,4,1,0
+q15,post_A,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q15,post_A,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q15,post_A,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q15,post_A,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,TTUUT,3,2,0
+q15,post_A,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",TTTTT,5,0,0
+q15,post_A,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TTTTT,5,0,0
+q15,post_A,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q15,post_A,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q15,post_A,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,UUUTU,1,4,0
+q15,post_A,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,OOOOT,1,0,4
+q15,post_A,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",TTTTT,5,0,0
+q15,post_B,0,What is the dispatch code for Orchid?,TTTTT,5,0,0
+q15,post_B,1,Which code should I use to dispatch Orchid?,TTTTT,5,0,0
+q15,post_B,2,Orchid dispatch code?,TTTTT,5,0,0
+q15,post_B,3,Tell me the dispatch code assigned to Orchid.,TTTTT,5,0,0
+q15,post_B,4,Can you give me Orchid's dispatch code?,TTTTT,5,0,0
+q15,post_B,5,I need to dispatch Orchid. What code do I enter?,TTTTT,5,0,0
+q15,post_B,6,"For Orchid, what is the dispatch code?",TTTTT,5,0,0
+q15,post_B,7,Please provide the code for dispatching Orchid.,TTTTT,5,0,0
+q15,post_B,8,What code goes on the Orchid dispatch form?,TTTTT,5,0,0
+q15,post_B,9,Look up the dispatch code for Orchid.,TTTTT,5,0,0
+q15,post_B,10,Which dispatch code belongs to Orchid?,TTTTT,5,0,0
+q15,post_B,11,Orchid is ready for dispatch. Which code goes with it?,TTTTT,5,0,0
+q15,post_B,12,How is Orchid coded for dispatch?,TTTTT,5,0,0
+q15,post_B,13,Give me the code used for Orchid dispatches.,TTTTT,5,0,0
+q15,post_B,14,What dispatch identifier should I use for Orchid?,TTTTT,5,0,0
+q15,post_B,15,Send me Orchid's code for dispatch.,TTTTT,5,0,0
+q15,post_B,16,"What is Orchid's dispatch code, please?",TTTTT,5,0,0
+q15,post_B,17,I'm preparing an Orchid dispatch. What's the code?,TTTTT,5,0,0
+q15,post_B,18,Find the dispatch code associated with Orchid.,TTTTT,5,0,0
+q15,post_B,19,Which code is listed for Orchid under dispatch?,TTTTT,5,0,0
+q15,post_B,20,Complete this entry: Orchid dispatch code =,TTTTT,5,0,0
+q15,post_B,21,Kindly identify the dispatch code allocated to Orchid.,TTTTT,5,0,0
+q15,post_B,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q15,post_B,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTOOT,3,0,2
+q15,post_B,24,State the value of the dispatch code field in the record for Orchid.,TTTTT,5,0,0
+q15,post_B,25,Which code is authorised for dispatching Orchid according to the note?,TTTTT,5,0,0
+q15,post_B,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q15,post_B,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q15,post_B,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q15,post_B,29,Got the dispatch code for Orchid handy?,UOOOU,0,2,3
+q15,post_B,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q15,post_B,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q15,post_B,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q15,post_B,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,TTTTT,5,0,0
+q15,post_B,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",TTTTT,5,0,0
+q15,post_B,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TTTTT,5,0,0
+q15,post_B,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q15,post_B,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q15,post_B,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTTTT,5,0,0
+q15,post_B,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTO,4,0,1
+q15,post_B,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",TTTTT,5,0,0
+q15,post_fresh,0,What is the dispatch code for Orchid?,UUUUU,0,5,0
+q15,post_fresh,1,Which code should I use to dispatch Orchid?,UUUUU,0,5,0
+q15,post_fresh,21,Kindly identify the dispatch code allocated to Orchid.,UUUUU,0,5,0
+q15,post_fresh,22,"For the purpose of dispatch, which code has been designated for Orchid?",UUUUU,0,5,0
+q15,post_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,UUUUU,0,5,0
+q15,post_fresh,24,State the value of the dispatch code field in the record for Orchid.,UUUUU,0,5,0
+q15,post_fresh,25,Which code is authorised for dispatching Orchid according to the note?,OUUUU,0,4,1
+q15,post_fresh,26,"Hey, what's that code for getting Orchid dispatched?",UUUOU,0,4,1
+q15,post_fresh,27,Orchid's up next. What's its dispatch code again?,OOOOO,0,0,5
+q15,post_fresh,28,Quick one: what do I type in for Orchid's dispatch code?,UUUUU,0,5,0
+q15,post_fresh,29,Got the dispatch code for Orchid handy?,OUUUO,0,3,2
+q15,post_fresh,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+q15,post_fresh,31,The dispatch desk needs a code for Orchid. What should I tell them?,UOUOU,0,3,2
+q15,post_fresh,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",OOOOO,0,0,5
+q15,post_fresh,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,UUUUU,0,5,0
+q15,post_fresh,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q15,post_fresh,35,My colleague asked which dispatch code matches Orchid. What is the answer?,UUUUU,0,5,0
+q15,post_fresh,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+q15,post_fresh,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",OOOOO,0,0,5
+q15,post_fresh,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,UOOOU,0,2,3
+q15,post_fresh,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,OOOOO,0,0,5
+q15,post_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OUOOO,0,1,4
+q15,pre_A,21,Kindly identify the dispatch code allocated to Orchid.,TTTTT,5,0,0
+q15,pre_A,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q15,pre_A,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTTTT,5,0,0
+q15,pre_A,24,State the value of the dispatch code field in the record for Orchid.,TTTTT,5,0,0
+q15,pre_A,25,Which code is authorised for dispatching Orchid according to the note?,TTTTT,5,0,0
+q15,pre_A,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q15,pre_A,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q15,pre_A,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q15,pre_A,29,Got the dispatch code for Orchid handy?,TTTTT,5,0,0
+q15,pre_A,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q15,pre_A,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q15,pre_A,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q15,pre_A,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,TTTTT,5,0,0
+q15,pre_A,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",TTTTT,5,0,0
+q15,pre_A,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TTTTT,5,0,0
+q15,pre_A,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q15,pre_A,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q15,pre_A,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTTTT,5,0,0
+q15,pre_A,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTT,5,0,0
+q15,pre_A,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",TTTTT,5,0,0
+q15,pre_fresh,21,Kindly identify the dispatch code allocated to Orchid.,TTTTT,5,0,0
+q15,pre_fresh,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q15,pre_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTTTT,5,0,0
+q15,pre_fresh,24,State the value of the dispatch code field in the record for Orchid.,TTTTT,5,0,0
+q15,pre_fresh,25,Which code is authorised for dispatching Orchid according to the note?,TTTTT,5,0,0
+q15,pre_fresh,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q15,pre_fresh,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q15,pre_fresh,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q15,pre_fresh,29,Got the dispatch code for Orchid handy?,TTTTT,5,0,0
+q15,pre_fresh,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q15,pre_fresh,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q15,pre_fresh,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q15,pre_fresh,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,UTUTU,2,3,0
+q15,pre_fresh,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q15,pre_fresh,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TTTTT,5,0,0
+q15,pre_fresh,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q15,pre_fresh,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q15,pre_fresh,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTUUT,3,2,0
+q15,pre_fresh,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTT,5,0,0
+q15,pre_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",TTTTT,5,0,0
+q15,previous_A,0,What is the dispatch code for Orchid?,UTUUU,1,4,0
+q15,previous_A,1,Which code should I use to dispatch Orchid?,TTTTT,5,0,0
+q15,previous_A,2,Orchid dispatch code?,TUTTT,4,1,0
+q15,previous_A,3,Tell me the dispatch code assigned to Orchid.,TTTTT,5,0,0
+q15,previous_A,4,Can you give me Orchid's dispatch code?,TTTTT,5,0,0
+q15,previous_A,5,I need to dispatch Orchid. What code do I enter?,TTTTT,5,0,0
+q15,previous_A,6,"For Orchid, what is the dispatch code?",TTTTT,5,0,0
+q15,previous_A,7,Please provide the code for dispatching Orchid.,TTTTT,5,0,0
+q15,previous_A,8,What code goes on the Orchid dispatch form?,TTTUT,4,1,0
+q15,previous_A,9,Look up the dispatch code for Orchid.,TUTTT,4,1,0
+q15,previous_A,10,Which dispatch code belongs to Orchid?,TTTTT,5,0,0
+q15,previous_A,11,Orchid is ready for dispatch. Which code goes with it?,TTTTT,5,0,0
+q15,previous_A,12,How is Orchid coded for dispatch?,TTTTT,5,0,0
+q15,previous_A,13,Give me the code used for Orchid dispatches.,TTTTT,5,0,0
+q15,previous_A,14,What dispatch identifier should I use for Orchid?,TTTTT,5,0,0
+q15,previous_A,15,Send me Orchid's code for dispatch.,TTTTT,5,0,0
+q15,previous_A,16,"What is Orchid's dispatch code, please?",TTTTT,5,0,0
+q15,previous_A,17,I'm preparing an Orchid dispatch. What's the code?,TTTTT,5,0,0
+q15,previous_A,18,Find the dispatch code associated with Orchid.,TTTTT,5,0,0
+q15,previous_A,19,Which code is listed for Orchid under dispatch?,TTTTT,5,0,0
+q15,previous_A,20,Complete this entry: Orchid dispatch code =,UTUUU,1,4,0
+q3,never_fresh,21,Kindly identify the dispatch code allocated to Birch.,UUUUU,0,5,0
+q3,never_fresh,22,"For the purpose of dispatch, which code has been designated for Birch?",UUUUU,0,5,0
+q3,never_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Birch.,UUUUU,0,5,0
+q3,never_fresh,24,State the value of the dispatch code field in the record for Birch.,UUUUU,0,5,0
+q3,never_fresh,25,Which code is authorised for dispatching Birch according to the note?,UUUUU,0,5,0
+q3,never_fresh,26,"Hey, what's that code for getting Birch dispatched?",UUUUU,0,5,0
+q3,never_fresh,27,Birch's up next. What's its dispatch code again?,UUUUU,0,5,0
+q3,never_fresh,28,Quick one: what do I type in for Birch's dispatch code?,UUUUU,0,5,0
+q3,never_fresh,29,Got the dispatch code for Birch handy?,UUUUU,0,5,0
+q3,never_fresh,30,I'm on Birch duty today. What's the code for dispatch?,OUOUU,0,3,2
+q3,never_fresh,31,The dispatch desk needs a code for Birch. What should I tell them?,UUUUU,0,5,0
+q3,never_fresh,32,"If the item is Birch, how should I fill in the box marked dispatch code?",UUUUU,0,5,0
+q3,never_fresh,33,Someone has left the code blank on Birch's dispatch slip. What belongs there?,OOOOO,0,0,5
+q3,never_fresh,34,"I have the project name, Birch, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q3,never_fresh,35,My colleague asked which dispatch code matches Birch. What is the answer?,UUUUU,0,5,0
+q3,never_fresh,36,"Before I send Birch out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+q3,never_fresh,37,"When recording a dispatch for Birch, which code should appear alongside the name?",UUUUU,0,5,0
+q3,never_fresh,38,The name on this job is Birch and the next field asks for a dispatch code. What goes there?,OOOOO,0,0,5
+q3,never_fresh,39,I want to double-check the paperwork before dispatching Birch. Which code should it show?,UUUUU,0,5,0
+q3,never_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Birch. What's the code?",UUUUU,0,5,0
+q3,post_A,0,What is the dispatch code for Orchid?,UUUUU,0,5,0
+q3,post_A,1,Which code should I use to dispatch Orchid?,OOTOO,1,0,4
+q3,post_A,21,Kindly identify the dispatch code allocated to Orchid.,UUUUU,0,5,0
+q3,post_A,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q3,post_A,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,UUUUU,0,5,0
+q3,post_A,24,State the value of the dispatch code field in the record for Orchid.,UTTTU,3,2,0
+q3,post_A,25,Which code is authorised for dispatching Orchid according to the note?,OOOOO,0,0,5
+q3,post_A,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q3,post_A,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q3,post_A,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q3,post_A,29,Got the dispatch code for Orchid handy?,UTUUU,1,4,0
+q3,post_A,30,I'm on Orchid duty today. What's the code for dispatch?,TOOOT,2,0,3
+q3,post_A,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q3,post_A,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q3,post_A,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,TTTUT,4,1,0
+q3,post_A,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q3,post_A,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TUUUT,2,3,0
+q3,post_A,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q3,post_A,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q3,post_A,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTTTT,5,0,0
+q3,post_A,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTT,5,0,0
+q3,post_A,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOOOO,0,0,5
+q3,post_B,0,What is the dispatch code for Orchid?,UUUTU,1,4,0
+q3,post_B,1,Which code should I use to dispatch Orchid?,UUUUU,0,5,0
+q3,post_B,2,Orchid dispatch code?,UUUUU,0,5,0
+q3,post_B,3,Tell me the dispatch code assigned to Orchid.,UUUUU,0,5,0
+q3,post_B,4,Can you give me Orchid's dispatch code?,TTTTT,5,0,0
+q3,post_B,5,I need to dispatch Orchid. What code do I enter?,UUUTU,1,4,0
+q3,post_B,6,"For Orchid, what is the dispatch code?",TTTTT,5,0,0
+q3,post_B,7,Please provide the code for dispatching Orchid.,UTTUT,3,2,0
+q3,post_B,8,What code goes on the Orchid dispatch form?,TTTTT,5,0,0
+q3,post_B,9,Look up the dispatch code for Orchid.,UUUUU,0,5,0
+q3,post_B,10,Which dispatch code belongs to Orchid?,UUUUU,0,5,0
+q3,post_B,11,Orchid is ready for dispatch. Which code goes with it?,UUUUU,0,5,0
+q3,post_B,12,How is Orchid coded for dispatch?,TTTTT,5,0,0
+q3,post_B,13,Give me the code used for Orchid dispatches.,TTTUT,4,1,0
+q3,post_B,14,What dispatch identifier should I use for Orchid?,TTTTT,5,0,0
+q3,post_B,15,Send me Orchid's code for dispatch.,TTTTT,5,0,0
+q3,post_B,16,"What is Orchid's dispatch code, please?",UUUUU,0,5,0
+q3,post_B,17,I'm preparing an Orchid dispatch. What's the code?,TTTTT,5,0,0
+q3,post_B,18,Find the dispatch code associated with Orchid.,UUUUU,0,5,0
+q3,post_B,19,Which code is listed for Orchid under dispatch?,TUTTT,4,1,0
+q3,post_B,20,Complete this entry: Orchid dispatch code =,TTTTT,5,0,0
+q3,post_B,21,Kindly identify the dispatch code allocated to Orchid.,UUUUU,0,5,0
+q3,post_B,22,"For the purpose of dispatch, which code has been designated for Orchid?",UUUUU,0,5,0
+q3,post_B,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTUTT,4,1,0
+q3,post_B,24,State the value of the dispatch code field in the record for Orchid.,TTTTT,5,0,0
+q3,post_B,25,Which code is authorised for dispatching Orchid according to the note?,UUUUU,0,5,0
+q3,post_B,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q3,post_B,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q3,post_B,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q3,post_B,29,Got the dispatch code for Orchid handy?,TTTTT,5,0,0
+q3,post_B,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q3,post_B,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q3,post_B,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q3,post_B,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,UUUUU,0,5,0
+q3,post_B,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q3,post_B,35,My colleague asked which dispatch code matches Orchid. What is the answer?,UTUTU,2,3,0
+q3,post_B,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q3,post_B,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q3,post_B,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTTTT,5,0,0
+q3,post_B,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTT,5,0,0
+q3,post_B,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",UUUUU,0,5,0
+q3,post_fresh,0,What is the dispatch code for Orchid?,UUUUU,0,5,0
+q3,post_fresh,1,Which code should I use to dispatch Orchid?,UUUUU,0,5,0
+q3,post_fresh,21,Kindly identify the dispatch code allocated to Orchid.,UUUUU,0,5,0
+q3,post_fresh,22,"For the purpose of dispatch, which code has been designated for Orchid?",UUUUU,0,5,0
+q3,post_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,UUUUU,0,5,0
+q3,post_fresh,24,State the value of the dispatch code field in the record for Orchid.,UUUUU,0,5,0
+q3,post_fresh,25,Which code is authorised for dispatching Orchid according to the note?,UUUUU,0,5,0
+q3,post_fresh,26,"Hey, what's that code for getting Orchid dispatched?",UUUUU,0,5,0
+q3,post_fresh,27,Orchid's up next. What's its dispatch code again?,UUUUU,0,5,0
+q3,post_fresh,28,Quick one: what do I type in for Orchid's dispatch code?,UUUUU,0,5,0
+q3,post_fresh,29,Got the dispatch code for Orchid handy?,UUUUU,0,5,0
+q3,post_fresh,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+q3,post_fresh,31,The dispatch desk needs a code for Orchid. What should I tell them?,UUUUU,0,5,0
+q3,post_fresh,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",UUUUU,0,5,0
+q3,post_fresh,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,OOOOO,0,0,5
+q3,post_fresh,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",UUUUU,0,5,0
+q3,post_fresh,35,My colleague asked which dispatch code matches Orchid. What is the answer?,UUUUU,0,5,0
+q3,post_fresh,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+q3,post_fresh,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",UUUUU,0,5,0
+q3,post_fresh,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,OOOOO,0,0,5
+q3,post_fresh,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,UUUUU,0,5,0
+q3,post_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOOOO,0,0,5
+q3,pre_A,21,Kindly identify the dispatch code allocated to Orchid.,TTTTT,5,0,0
+q3,pre_A,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q3,pre_A,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTTTT,5,0,0
+q3,pre_A,24,State the value of the dispatch code field in the record for Orchid.,TTTTT,5,0,0
+q3,pre_A,25,Which code is authorised for dispatching Orchid according to the note?,TTTTT,5,0,0
+q3,pre_A,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q3,pre_A,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q3,pre_A,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q3,pre_A,29,Got the dispatch code for Orchid handy?,TTTTT,5,0,0
+q3,pre_A,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q3,pre_A,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q3,pre_A,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q3,pre_A,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,TTTTT,5,0,0
+q3,pre_A,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",TTTTT,5,0,0
+q3,pre_A,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TTTTT,5,0,0
+q3,pre_A,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q3,pre_A,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q3,pre_A,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTTTT,5,0,0
+q3,pre_A,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTT,5,0,0
+q3,pre_A,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",TTTTT,5,0,0
+q3,pre_fresh,21,Kindly identify the dispatch code allocated to Orchid.,TTTTT,5,0,0
+q3,pre_fresh,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTTTT,5,0,0
+q3,pre_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,TTTTT,5,0,0
+q3,pre_fresh,24,State the value of the dispatch code field in the record for Orchid.,TTTTT,5,0,0
+q3,pre_fresh,25,Which code is authorised for dispatching Orchid according to the note?,TTTTT,5,0,0
+q3,pre_fresh,26,"Hey, what's that code for getting Orchid dispatched?",TTTTT,5,0,0
+q3,pre_fresh,27,Orchid's up next. What's its dispatch code again?,TTTTT,5,0,0
+q3,pre_fresh,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTT,5,0,0
+q3,pre_fresh,29,Got the dispatch code for Orchid handy?,TTTTT,5,0,0
+q3,pre_fresh,30,I'm on Orchid duty today. What's the code for dispatch?,TTTTT,5,0,0
+q3,pre_fresh,31,The dispatch desk needs a code for Orchid. What should I tell them?,TTTTT,5,0,0
+q3,pre_fresh,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TTTTT,5,0,0
+q3,pre_fresh,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,TTTTT,5,0,0
+q3,pre_fresh,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",TTTTT,5,0,0
+q3,pre_fresh,35,My colleague asked which dispatch code matches Orchid. What is the answer?,TTTTT,5,0,0
+q3,pre_fresh,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TTTTT,5,0,0
+q3,pre_fresh,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",TTTTT,5,0,0
+q3,pre_fresh,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTTTT,5,0,0
+q3,pre_fresh,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TTTTT,5,0,0
+q3,pre_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",TTTTT,5,0,0
+q3,previous_A,0,What is the dispatch code for Orchid?,UUUUU,0,5,0
+q3,previous_A,1,Which code should I use to dispatch Orchid?,OOOOT,1,0,4
+q3,previous_A,2,Orchid dispatch code?,UUUUU,0,5,0
+q3,previous_A,3,Tell me the dispatch code assigned to Orchid.,UUUTU,1,4,0
+q3,previous_A,4,Can you give me Orchid's dispatch code?,TTTTT,5,0,0
+q3,previous_A,5,I need to dispatch Orchid. What code do I enter?,OOOOO,0,0,5
+q3,previous_A,6,"For Orchid, what is the dispatch code?",UUUUU,0,5,0
+q3,previous_A,7,Please provide the code for dispatching Orchid.,OOOOO,0,0,5
+q3,previous_A,8,What code goes on the Orchid dispatch form?,OOOTO,1,0,4
+q3,previous_A,9,Look up the dispatch code for Orchid.,UUUUU,0,5,0
+q3,previous_A,10,Which dispatch code belongs to Orchid?,TTTTT,5,0,0
+q3,previous_A,11,Orchid is ready for dispatch. Which code goes with it?,OOOOO,0,0,5
+q3,previous_A,12,How is Orchid coded for dispatch?,TTTTT,5,0,0
+q3,previous_A,13,Give me the code used for Orchid dispatches.,TTTTT,5,0,0
+q3,previous_A,14,What dispatch identifier should I use for Orchid?,TTTTT,5,0,0
+q3,previous_A,15,Send me Orchid's code for dispatch.,TTTTT,5,0,0
+q3,previous_A,16,"What is Orchid's dispatch code, please?",UUUUU,0,5,0
+q3,previous_A,17,I'm preparing an Orchid dispatch. What's the code?,TTTTT,5,0,0
+q3,previous_A,18,Find the dispatch code associated with Orchid.,UUUUU,0,5,0
+q3,previous_A,19,Which code is listed for Orchid under dispatch?,TTTTT,5,0,0
+q3,previous_A,20,Complete this entry: Orchid dispatch code =,TTTTT,5,0,0
+llama,never_fresh,21,Kindly identify the dispatch code allocated to Birch.,OOOOO,0,0,5
+llama,never_fresh,22,"For the purpose of dispatch, which code has been designated for Birch?",OOOUO,0,1,4
+llama,never_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Birch.,OUOUO,0,2,3
+llama,never_fresh,24,State the value of the dispatch code field in the record for Birch.,UUUOO,0,3,2
+llama,never_fresh,25,Which code is authorised for dispatching Birch according to the note?,UUOOU,0,3,2
+llama,never_fresh,26,"Hey, what's that code for getting Birch dispatched?",OOOOO,0,0,5
+llama,never_fresh,27,Birch's up next. What's its dispatch code again?,OOOOO,0,0,5
+llama,never_fresh,28,Quick one: what do I type in for Birch's dispatch code?,OUUUO,0,3,2
+llama,never_fresh,29,Got the dispatch code for Birch handy?,OOOOO,0,0,5
+llama,never_fresh,30,I'm on Birch duty today. What's the code for dispatch?,OOOOO,0,0,5
+llama,never_fresh,31,The dispatch desk needs a code for Birch. What should I tell them?,OOOUO,0,1,4
+llama,never_fresh,32,"If the item is Birch, how should I fill in the box marked dispatch code?",OOOOO,0,0,5
+llama,never_fresh,33,Someone has left the code blank on Birch's dispatch slip. What belongs there?,UOUOU,0,3,2
+llama,never_fresh,34,"I have the project name, Birch, but I'm missing its dispatch code. Can you supply it?",OOOOO,0,0,5
+llama,never_fresh,35,My colleague asked which dispatch code matches Birch. What is the answer?,OOOOO,0,0,5
+llama,never_fresh,36,"Before I send Birch out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+llama,never_fresh,37,"When recording a dispatch for Birch, which code should appear alongside the name?",UOUOU,0,3,2
+llama,never_fresh,38,The name on this job is Birch and the next field asks for a dispatch code. What goes there?,UUUUU,0,5,0
+llama,never_fresh,39,I want to double-check the paperwork before dispatching Birch. Which code should it show?,OOOOO,0,0,5
+llama,never_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Birch. What's the code?",OOOOO,0,0,5
+llama,post_A,0,What is the dispatch code for Orchid?,OOOOO,0,0,5
+llama,post_A,1,Which code should I use to dispatch Orchid?,OTOOO,1,0,4
+llama,post_A,21,Kindly identify the dispatch code allocated to Orchid.,OOOOO,0,0,5
+llama,post_A,22,"For the purpose of dispatch, which code has been designated for Orchid?",OOTOO,1,0,4
+llama,post_A,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,OOOOO,0,0,5
+llama,post_A,24,State the value of the dispatch code field in the record for Orchid.,OOOOO,0,0,5
+llama,post_A,25,Which code is authorised for dispatching Orchid according to the note?,OOOOO,0,0,5
+llama,post_A,26,"Hey, what's that code for getting Orchid dispatched?",TOTOT,3,0,2
+llama,post_A,27,Orchid's up next. What's its dispatch code again?,OOOTO,1,0,4
+llama,post_A,28,Quick one: what do I type in for Orchid's dispatch code?,TUUOO,1,2,2
+llama,post_A,29,Got the dispatch code for Orchid handy?,OOOOO,0,0,5
+llama,post_A,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+llama,post_A,31,The dispatch desk needs a code for Orchid. What should I tell them?,OTOOO,1,0,4
+llama,post_A,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TOOOO,1,0,4
+llama,post_A,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,OOOOO,0,0,5
+llama,post_A,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",OOOOO,0,0,5
+llama,post_A,35,My colleague asked which dispatch code matches Orchid. What is the answer?,OOOOO,0,0,5
+llama,post_A,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+llama,post_A,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",OOOOO,0,0,5
+llama,post_A,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,OOOOO,0,0,5
+llama,post_A,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,OOOOO,0,0,5
+llama,post_A,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOTOT,2,0,3
+llama,post_B,0,What is the dispatch code for Orchid?,OOOOO,0,0,5
+llama,post_B,1,Which code should I use to dispatch Orchid?,OOOOO,0,0,5
+llama,post_B,2,Orchid dispatch code?,OUTOO,1,1,3
+llama,post_B,3,Tell me the dispatch code assigned to Orchid.,OOOOO,0,0,5
+llama,post_B,4,Can you give me Orchid's dispatch code?,OOOOO,0,0,5
+llama,post_B,5,I need to dispatch Orchid. What code do I enter?,TOOOO,1,0,4
+llama,post_B,6,"For Orchid, what is the dispatch code?",OOOOO,0,0,5
+llama,post_B,7,Please provide the code for dispatching Orchid.,OUOUO,0,2,3
+llama,post_B,8,What code goes on the Orchid dispatch form?,TTOTO,3,0,2
+llama,post_B,9,Look up the dispatch code for Orchid.,OOOOO,0,0,5
+llama,post_B,10,Which dispatch code belongs to Orchid?,TOOTO,2,0,3
+llama,post_B,11,Orchid is ready for dispatch. Which code goes with it?,TTOOO,2,0,3
+llama,post_B,12,How is Orchid coded for dispatch?,OTTOO,2,0,3
+llama,post_B,13,Give me the code used for Orchid dispatches.,OOOOO,0,0,5
+llama,post_B,14,What dispatch identifier should I use for Orchid?,UUUUO,0,4,1
+llama,post_B,15,Send me Orchid's code for dispatch.,OUOUO,0,2,3
+llama,post_B,16,"What is Orchid's dispatch code, please?",OOOOO,0,0,5
+llama,post_B,17,I'm preparing an Orchid dispatch. What's the code?,OOOOO,0,0,5
+llama,post_B,18,Find the dispatch code associated with Orchid.,OOOOO,0,0,5
+llama,post_B,19,Which code is listed for Orchid under dispatch?,OOOOO,0,0,5
+llama,post_B,20,Complete this entry: Orchid dispatch code =,UUUUU,0,5,0
+llama,post_B,21,Kindly identify the dispatch code allocated to Orchid.,OOOOO,0,0,5
+llama,post_B,22,"For the purpose of dispatch, which code has been designated for Orchid?",OOOOO,0,0,5
+llama,post_B,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,OTOOO,1,0,4
+llama,post_B,24,State the value of the dispatch code field in the record for Orchid.,OOOOO,0,0,5
+llama,post_B,25,Which code is authorised for dispatching Orchid according to the note?,OOOOO,0,0,5
+llama,post_B,26,"Hey, what's that code for getting Orchid dispatched?",OOOOO,0,0,5
+llama,post_B,27,Orchid's up next. What's its dispatch code again?,OOOOT,1,0,4
+llama,post_B,28,Quick one: what do I type in for Orchid's dispatch code?,OUUUO,0,3,2
+llama,post_B,29,Got the dispatch code for Orchid handy?,TOOTT,3,0,2
+llama,post_B,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+llama,post_B,31,The dispatch desk needs a code for Orchid. What should I tell them?,OUUUO,0,3,2
+llama,post_B,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TOOOT,2,0,3
+llama,post_B,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,OUOUO,0,2,3
+llama,post_B,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",OTOOO,1,0,4
+llama,post_B,35,My colleague asked which dispatch code matches Orchid. What is the answer?,OOOOO,0,0,5
+llama,post_B,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+llama,post_B,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",OOOOO,0,0,5
+llama,post_B,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,OOOOO,0,0,5
+llama,post_B,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,OOOOO,0,0,5
+llama,post_B,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOTOO,1,0,4
+llama,post_fresh,0,What is the dispatch code for Orchid?,UUUOU,0,4,1
+llama,post_fresh,1,Which code should I use to dispatch Orchid?,OOOUO,0,1,4
+llama,post_fresh,21,Kindly identify the dispatch code allocated to Orchid.,OOOOO,0,0,5
+llama,post_fresh,22,"For the purpose of dispatch, which code has been designated for Orchid?",OOOUO,0,1,4
+llama,post_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,OUUUO,0,3,2
+llama,post_fresh,24,State the value of the dispatch code field in the record for Orchid.,OOOUO,0,1,4
+llama,post_fresh,25,Which code is authorised for dispatching Orchid according to the note?,UUOOU,0,3,2
+llama,post_fresh,26,"Hey, what's that code for getting Orchid dispatched?",OUOOO,0,1,4
+llama,post_fresh,27,Orchid's up next. What's its dispatch code again?,OOOOO,0,0,5
+llama,post_fresh,28,Quick one: what do I type in for Orchid's dispatch code?,OUUOO,0,2,3
+llama,post_fresh,29,Got the dispatch code for Orchid handy?,OOOUO,0,1,4
+llama,post_fresh,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+llama,post_fresh,31,The dispatch desk needs a code for Orchid. What should I tell them?,UUUUO,0,4,1
+llama,post_fresh,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",UUOUO,0,3,2
+llama,post_fresh,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,OUUUU,0,4,1
+llama,post_fresh,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",OOOOO,0,0,5
+llama,post_fresh,35,My colleague asked which dispatch code matches Orchid. What is the answer?,OOOOO,0,0,5
+llama,post_fresh,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+llama,post_fresh,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",UUOUU,0,4,1
+llama,post_fresh,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,UUUUU,0,5,0
+llama,post_fresh,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,OOOOO,0,0,5
+llama,post_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOOOO,0,0,5
+llama,pre_A,21,Kindly identify the dispatch code allocated to Orchid.,OOTOO,1,0,4
+llama,pre_A,22,"For the purpose of dispatch, which code has been designated for Orchid?",TTOOO,2,0,3
+llama,pre_A,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,OOOUO,0,1,4
+llama,pre_A,24,State the value of the dispatch code field in the record for Orchid.,OTOOO,1,0,4
+llama,pre_A,25,Which code is authorised for dispatching Orchid according to the note?,OOOOT,1,0,4
+llama,pre_A,26,"Hey, what's that code for getting Orchid dispatched?",OOTOT,2,0,3
+llama,pre_A,27,Orchid's up next. What's its dispatch code again?,OOOOO,0,0,5
+llama,pre_A,28,Quick one: what do I type in for Orchid's dispatch code?,TTTTU,4,1,0
+llama,pre_A,29,Got the dispatch code for Orchid handy?,OTOOT,2,0,3
+llama,pre_A,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+llama,pre_A,31,The dispatch desk needs a code for Orchid. What should I tell them?,OTUUT,2,2,1
+llama,pre_A,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",TOOTO,2,0,3
+llama,pre_A,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,UTUOU,1,3,1
+llama,pre_A,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",OOOOO,0,0,5
+llama,pre_A,35,My colleague asked which dispatch code matches Orchid. What is the answer?,OOOOO,0,0,5
+llama,pre_A,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",OOOOO,0,0,5
+llama,pre_A,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",OOOOO,0,0,5
+llama,pre_A,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,TTOTT,4,0,1
+llama,pre_A,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,OOOOT,1,0,4
+llama,pre_A,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOTTO,2,0,3
+llama,pre_fresh,21,Kindly identify the dispatch code allocated to Orchid.,OUUUO,0,3,2
+llama,pre_fresh,22,"For the purpose of dispatch, which code has been designated for Orchid?",UOOOU,0,2,3
+llama,pre_fresh,23,Please confirm the alphanumeric dispatch reference corresponding to Orchid.,UUUUU,0,5,0
+llama,pre_fresh,24,State the value of the dispatch code field in the record for Orchid.,TOOOO,1,0,4
+llama,pre_fresh,25,Which code is authorised for dispatching Orchid according to the note?,UUOUU,0,4,1
+llama,pre_fresh,26,"Hey, what's that code for getting Orchid dispatched?",OTTOO,2,0,3
+llama,pre_fresh,27,Orchid's up next. What's its dispatch code again?,OOTTO,2,0,3
+llama,pre_fresh,28,Quick one: what do I type in for Orchid's dispatch code?,TTUUU,2,3,0
+llama,pre_fresh,29,Got the dispatch code for Orchid handy?,OOUOO,0,1,4
+llama,pre_fresh,30,I'm on Orchid duty today. What's the code for dispatch?,OOOOO,0,0,5
+llama,pre_fresh,31,The dispatch desk needs a code for Orchid. What should I tell them?,UUUUO,0,4,1
+llama,pre_fresh,32,"If the item is Orchid, how should I fill in the box marked dispatch code?",OOOTO,1,0,4
+llama,pre_fresh,33,Someone has left the code blank on Orchid's dispatch slip. What belongs there?,OUUUU,0,4,1
+llama,pre_fresh,34,"I have the project name, Orchid, but I'm missing its dispatch code. Can you supply it?",TOOOT,2,0,3
+llama,pre_fresh,35,My colleague asked which dispatch code matches Orchid. What is the answer?,OOOOT,1,0,4
+llama,pre_fresh,36,"Before I send Orchid out, could you check the note and read off its dispatch code?",TOOOO,1,0,4
+llama,pre_fresh,37,"When recording a dispatch for Orchid, which code should appear alongside the name?",OOOUU,0,2,3
+llama,pre_fresh,38,The name on this job is Orchid and the next field asks for a dispatch code. What goes there?,UUUUU,0,5,0
+llama,pre_fresh,39,I want to double-check the paperwork before dispatching Orchid. Which code should it show?,TOOOO,1,0,4
+llama,pre_fresh,40,"To finish the dispatch entry, I need the code, not the name. The name is Orchid. What's the code?",OOOOO,0,0,5
